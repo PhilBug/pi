@@ -1,3 +1,6 @@
+> [!NOTE]
+> **Fork retired:** This fork (`fix/copilot-reasoning-replay`) existed to fix GitHub Copilot `reasoning_opaque` / `reasoning_text` replay on `openai-completions` (required for multi-turn Gemini tool calls via GitHub Copilot). Upstream fixed this in `v1.7.0` via [earendil-works/pi#12505](https://github.com/earendil-works/pi/pull/12505) (fixing [earendil-works/pi#12418](https://github.com/earendil-works/pi/issues/12418)). Use the official `@earendil-works/pi-coding-agent` (`>= 1.7.0`) instead.
+
 <p align="center">
   <a href="https://pi.dev">
     <img alt="pi logo" src="https://pi.dev/logo-auto.svg" width="128">
